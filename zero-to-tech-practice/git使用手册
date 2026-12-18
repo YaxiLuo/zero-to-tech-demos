@@ -1,0 +1,4 @@
+git init: 新建
+git add .: 将文件添加到staging area暂存区
+git commit: 将staging area的内容提交到版本库repository
+git push: 上传到远程服务器中存储
